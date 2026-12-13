@@ -7,11 +7,11 @@ Last updated: December 13, 2026
 ## What the app stores
 - Your progress (town, buildings, coins, missions, settings) is stored **only on your device** (local storage) and never leaves it. Uninstalling the app or clearing its data deletes it.
 
-## Third-party resources
-To display the game, the app loads two public resources when it starts: the 3D library three.js (served by Cloudflare's CDN, `cdnjs.cloudflare.com`) and the Fredoka font (served by Google Fonts, `fonts.googleapis.com`). Like any web request, these providers technically receive your IP address and device information to deliver the files; the app itself sends them nothing else. See their own privacy policies for details.
+## Internet and third parties
+The game is fully self-contained: the 3D library and the font it uses are bundled inside the app, so it works offline and **does not contact any server**. No data is sent to us or to any third party.
 
 ## What the app does not do
-- No analytics, no tracking, no advertising identifier.
+- No analytics, no tracking, no advertising identifier. (The game keeps a few local play statistics, such as play time, on your device only; they are never sent anywhere.)
 - The in-game "ads" are simulated: no advertising network is contacted.
 - The app does not access your location, contacts, camera, microphone or files.
 
@@ -35,11 +35,11 @@ Dernière mise à jour : 13 décembre 2026
 ## Ce que l'application enregistre
 - Votre progression (ville, bâtiments, pièces, missions, réglages) est enregistrée **uniquement sur votre appareil** (stockage local) et n'en sort jamais. Désinstaller l'application ou effacer ses données la supprime.
 
-## Ressources tierces
-Pour afficher le jeu, l'application charge au démarrage deux ressources publiques : la bibliothèque 3D three.js (servie par le CDN de Cloudflare, `cdnjs.cloudflare.com`) et la police Fredoka (servie par Google Fonts, `fonts.googleapis.com`). Comme pour toute requête web, ces fournisseurs reçoivent techniquement votre adresse IP et des informations sur votre appareil pour livrer les fichiers ; l'application ne leur envoie rien d'autre. Consultez leurs politiques de confidentialité pour plus de détails.
+## Internet et tiers
+Le jeu est entièrement autonome : la bibliothèque 3D et la police qu'il utilise sont intégrées à l'application, qui fonctionne donc hors ligne et **ne contacte aucun serveur**. Aucune donnée n'est envoyée à nous ni à un tiers.
 
 ## Ce que l'application ne fait pas
-- Aucun outil d'analyse, aucun traçage, aucun identifiant publicitaire.
+- Aucun outil d'analyse, aucun traçage, aucun identifiant publicitaire. (Le jeu garde quelques statistiques de jeu, comme le temps de jeu, uniquement sur votre appareil ; elles ne sont jamais envoyées.)
 - Les « publicités » du jeu sont simulées : aucun réseau publicitaire n'est contacté.
 - L'application n'accède ni à votre position, ni à vos contacts, ni à l'appareil photo, ni au micro, ni à vos fichiers.
 
