@@ -4,3 +4,4 @@ Privacy policies of the apps.
 
 - [Fish Evolution](fish-evolution-privacy-policy.md)
 - [River Town Revival](town-revival-privacy-policy.md)
+- [Deep Clean Empire](deep-clean-empire-privacy-policy.md)
