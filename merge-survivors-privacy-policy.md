@@ -9,9 +9,11 @@ Last updated: December 18, 2026
 - Gameplay statistics (waves reached, merges, etc.) are kept locally for the in-game statistics screen. They are not sent anywhere.
 
 ## Advertising (Google AdMob)
-The app shows ads through Google AdMob:
-- **Rewarded ads**, only when you tap a button to watch one (to get extra weapons, a second chance after a defeat, or to double the coins earned);
-- **Interstitial (full-screen) ads**, shown between two runs, never in the middle of a fight.
+The app shows **full-screen ads (interstitials)** through Google AdMob:
+- ads shown between two runs;
+- ads shown when you tap a button to get a bonus in exchange (extra weapons, a second chance after a defeat, or doubling the coins earned).
+
+No ad is shown in the middle of a fight unless you ask for it.
 
 To serve and measure these ads, Google AdMob may collect and process, on its own behalf and under its own privacy policy:
 - your **advertising ID** (the Android advertising identifier) and device information (device model, operating system version, app version, language);
@@ -56,9 +58,11 @@ Dernière mise à jour : 18 décembre 2026
 - Les statistiques de jeu (vagues atteintes, fusions, etc.) sont conservées localement pour l'écran de statistiques du jeu. Elles ne sont envoyées nulle part.
 
 ## Publicité (Google AdMob)
-L'application affiche des publicités via Google AdMob :
-- des **publicités avec récompense**, uniquement lorsque vous appuyez sur un bouton pour en regarder une (pour obtenir des armes en plus, une seconde chance après une défaite, ou doubler les pièces gagnées) ;
-- des **publicités interstitielles (plein écran)**, affichées entre deux parties, jamais au milieu d'un combat.
+L'application affiche des **publicités plein écran (interstitielles)** via Google AdMob :
+- des publicités affichées entre deux parties ;
+- des publicités affichées lorsque vous appuyez sur un bouton pour obtenir un bonus en échange (armes en plus, seconde chance après une défaite, ou doublement des pièces gagnées).
+
+Aucune publicité n'est affichée au milieu d'un combat sans que vous l'ayez demandée.
 
 Pour diffuser et mesurer ces publicités, Google AdMob peut collecter et traiter, pour son propre compte et selon sa propre politique de confidentialité :
 - votre **identifiant publicitaire** (l'identifiant publicitaire Android) et des informations sur l'appareil (modèle, version du système, version de l'application, langue) ;
