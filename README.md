@@ -6,3 +6,4 @@ Privacy policies of the apps.
 - [River Town Revival](town-revival-privacy-policy.md)
 - [Deep Clean Empire](deep-clean-empire-privacy-policy.md)
 - [Wrecker Rogue](wrecker-rogue-privacy-policy.md)
+- [Merge Survivors](merge-survivors-privacy-policy.md)
