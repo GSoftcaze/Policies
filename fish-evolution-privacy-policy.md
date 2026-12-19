@@ -1,35 +1,35 @@
 # Fish Evolution – Privacy Policy
 
-Last updated: December 13, 2026
+Last updated: December 19, 2026
 
-**Fish Evolution** (package `com.skaaapi.fishevolution`) does not require an account and does not send any personal data to the developer. The only data collected is collected by **Google AdMob** when you choose to watch a rewarded video ad (see below).
+**Fish Evolution** (package `com.skaaapi.fishevolution`) does not require an account and we do not ask you for any personal information such as your name or e-mail. The app uses third-party services for analytics and attribution (Adjust, GameAnalytics, Facebook) and, when enabled, for advertising (Google AdMob), described below.
 
-## What the app stores
-- Your progress (best size, coins, skins, upgrades, achievements, missions, daily-chest streak, settings) is stored **only on your device** and never leaves it. Uninstalling the app deletes it.
+## What the app stores on your device
+- Your progress (best size, coins, skins, upgrades, achievements, missions, daily-chest streak, settings) is stored **only on your device** and never sent to us. Uninstalling the app or clearing its data deletes it.
 
 ## Advertising (Google AdMob)
-The app shows **rewarded video ads** through Google AdMob. An ad is only shown when you tap a button to watch one (for example to double your coins or to get a second chance), never during a game.
+- The game offers **optional ads** (for example to double your coins or to get a second chance), only when you tap a button, never during a game. They are served by **Google AdMob** when real ads are enabled; in some versions the ads are only simulated and no ad network is contacted.
+- To show ads, Google may collect and use data such as your **advertising ID**, IP address (approximate location), device and app information and ad interactions, to serve and measure ads and to prevent fraud. We do not receive this data.
+- Where required by law (European Economic Area, United Kingdom, Switzerland), a **consent form** (Google User Messaging Platform) is shown before real ads are served, so you can accept or refuse personalised ads.
+- You can reset or disable your advertising ID in your Android settings (Settings → Google → Ads).
+- More information: https://policies.google.com/technologies/ads and https://policies.google.com/privacy
 
-To serve and measure these ads, Google AdMob may collect and process, on its own behalf and under its own privacy policy:
-- your **advertising ID** (the Android advertising identifier) and device information (device model, operating system version, app version, language);
-- your **approximate location derived from your IP address**;
-- ad interaction data (ad requested, shown, viewed, clicked).
-
-The developer does **not** receive this data and does not build profiles from it. Google's practices are described at https://policies.google.com/privacy and https://policies.google.com/technologies/ads.
-
-**Your choices**
-- If you are in the European Economic Area, the United Kingdom or Switzerland, the app shows a **consent message** (Google User Messaging Platform) before any ad request. You can accept, refuse or change your choice.
-- On Android you can reset your advertising ID or opt out of ad personalization in *Settings > Google > Ads* (the exact path depends on your device).
-- If you never watch an ad, no ad is requested during normal play.
+## Analytics and attribution (Adjust, GameAnalytics, Facebook)
+- To understand how the game is played and to measure which campaigns bring players, the app uses:
+  - **Adjust** (attribution): install and session information, device and app information, IP address and the **advertising ID**.
+  - **GameAnalytics** (gameplay analytics): anonymous gameplay events (games started, finished or abandoned, final size, play time, evolutions, bonuses used, upgrades, in-game coins earned and spent, ad events), a randomly generated user identifier, device model, operating system, app version and country.
+  - **Facebook SDK** (campaign attribution): app install and activity information and the **advertising ID**.
+- This data does not identify you directly and we do not combine it with your name or contact details. Each provider processes it under its own privacy policy: https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy and https://www.facebook.com/privacy/policy/
+- You can reset or delete your advertising ID in your Android settings (Settings → Google → Ads).
 
 ## What the app does not do
-- No analytics, no account, no social sign-in, no in-app purchase.
+- No account, no social sign-in, no personal profile and no in-app purchase.
 - The app does not access your precise location, contacts, camera, microphone or files.
 - The leaderboard and the other fish in the game are **simulated** on your device; no other player's data is involved.
 
 ## Permissions
-- **Internet**: only to load ads.
-- **Advertising ID**: used by Google AdMob as described above.
+- **Internet**: to load ads and to send the analytics described above.
+- **Advertising ID**: used by the services described above.
 - **Notifications** (optional): if you allow it, the app schedules **local reminders** (for example "your daily chest is waiting") on your device, generated by the app itself without any server. You can turn them off in the app (Daily chest screen) or in your system settings.
 - **Vibration**: for haptic feedback during play. It can be turned off in the pause menu.
 
@@ -46,36 +46,36 @@ Open an issue at https://github.com/GSoftcaze/Policies/issues
 
 # Fish Evolution – Politique de confidentialité
 
-Dernière mise à jour : 13 décembre 2026
+Dernière mise à jour : 19 décembre 2026
 
-**Fish Evolution** (package `com.skaaapi.fishevolution`) ne nécessite aucun compte et n'envoie aucune donnée personnelle au développeur. Les seules données collectées le sont par **Google AdMob** lorsque vous choisissez de regarder une vidéo publicitaire récompensée (voir ci-dessous).
+**Fish Evolution** (package `com.skaaapi.fishevolution`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). L'application utilise des services tiers d'analyse et d'attribution (Adjust, GameAnalytics, Facebook) et, lorsqu'elles sont activées, de publicité (Google AdMob), décrits ci-dessous.
 
-## Ce que l'application enregistre
-- Votre progression (meilleure taille, pièces, skins, améliorations, succès, missions, série du coffre quotidien, réglages) est enregistrée **uniquement sur votre appareil** et n'en sort jamais. Désinstaller l'application la supprime.
+## Ce que l'application enregistre sur votre appareil
+- Votre progression (meilleure taille, pièces, skins, améliorations, succès, missions, série du coffre quotidien, réglages) est enregistrée **uniquement sur votre appareil** et ne nous est jamais envoyée. Désinstaller l'application ou effacer ses données la supprime.
 
 ## Publicité (Google AdMob)
-L'application affiche des **vidéos publicitaires récompensées** via Google AdMob. Une publicité n'est affichée que lorsque vous appuyez sur un bouton pour la regarder (par exemple pour doubler vos pièces ou obtenir une seconde chance), jamais pendant une partie.
+- Le jeu propose des **publicités facultatives** (par exemple pour doubler vos pièces ou obtenir une seconde chance), uniquement lorsque vous appuyez sur un bouton, jamais pendant une partie. Elles sont diffusées par **Google AdMob** lorsque les vraies publicités sont activées ; dans certaines versions, les publicités sont seulement simulées et aucun réseau publicitaire n'est contacté.
+- Pour afficher des publicités, Google peut collecter et utiliser des données comme votre **identifiant publicitaire**, votre adresse IP (localisation approximative), des informations sur l'appareil et l'application et vos interactions avec les annonces, afin de diffuser et mesurer les publicités et de lutter contre la fraude. Nous ne recevons pas ces données.
+- Lorsque la loi l'exige (Espace économique européen, Royaume-Uni, Suisse), un **formulaire de consentement** (Google User Messaging Platform) s'affiche avant la diffusion de vraies publicités pour accepter ou refuser les publicités personnalisées.
+- Vous pouvez réinitialiser ou désactiver votre identifiant publicitaire dans les réglages Android (Paramètres → Google → Annonces).
+- Plus d'informations : https://policies.google.com/technologies/ads et https://policies.google.com/privacy
 
-Pour diffuser et mesurer ces publicités, Google AdMob peut collecter et traiter, pour son propre compte et selon sa propre politique de confidentialité :
-- votre **identifiant publicitaire** (l'identifiant publicitaire Android) et des informations sur l'appareil (modèle, version du système, version de l'application, langue) ;
-- votre **localisation approximative déduite de votre adresse IP** ;
-- des données d'interaction avec les publicités (publicité demandée, affichée, vue, cliquée).
-
-Le développeur ne **reçoit pas** ces données et n'en tire aucun profil. Les pratiques de Google sont décrites sur https://policies.google.com/privacy et https://policies.google.com/technologies/ads.
-
-**Vos choix**
-- Si vous êtes dans l'Espace économique européen, au Royaume-Uni ou en Suisse, l'application affiche un **message de consentement** (Google User Messaging Platform) avant toute demande de publicité. Vous pouvez accepter, refuser ou modifier votre choix.
-- Sous Android, vous pouvez réinitialiser votre identifiant publicitaire ou désactiver la personnalisation des annonces dans *Paramètres > Google > Annonces* (le chemin exact dépend de votre appareil).
-- Si vous ne regardez jamais de publicité, aucune publicité n'est demandée pendant le jeu normal.
+## Analyse et attribution (Adjust, GameAnalytics, Facebook)
+- Pour comprendre comment le jeu est utilisé et mesurer quelles campagnes amènent des joueurs, l'application utilise :
+  - **Adjust** (attribution) : informations d'installation et de session, informations sur l'appareil et l'application, adresse IP et **identifiant publicitaire**.
+  - **GameAnalytics** (analyse du jeu) : événements de jeu anonymes (parties commencées, terminées ou abandonnées, taille finale, temps de jeu, évolutions, bonus utilisés, améliorations, pièces gagnées et dépensées, événements publicitaires), un identifiant d'utilisateur généré aléatoirement, le modèle d'appareil, le système, la version de l'application et le pays.
+  - **SDK Facebook** (attribution des campagnes) : informations d'installation et d'activité de l'application et **identifiant publicitaire**.
+- Ces données ne vous identifient pas directement et nous ne les associons ni à votre nom ni à vos coordonnées. Chaque prestataire les traite selon sa propre politique : https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy et https://www.facebook.com/privacy/policy/
+- Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android (Paramètres → Google → Annonces).
 
 ## Ce que l'application ne fait pas
-- Aucun outil d'analyse, aucun compte, aucune connexion via un réseau social, aucun achat intégré.
+- Aucun compte, aucune connexion via un réseau social, aucun profil personnel et aucun achat intégré.
 - L'application n'accède ni à votre position précise, ni à vos contacts, ni à l'appareil photo, ni au micro, ni à vos fichiers.
 - Le classement et les autres poissons du jeu sont **simulés** sur votre appareil ; aucune donnée d'un autre joueur n'est impliquée.
 
 ## Autorisations
-- **Internet** : uniquement pour charger les publicités.
-- **Identifiant publicitaire** : utilisé par Google AdMob comme décrit ci-dessus.
+- **Internet** : pour charger les publicités et envoyer les données d'analyse décrites ci-dessus.
+- **Identifiant publicitaire** : utilisé par les services décrits ci-dessus.
 - **Notifications** (facultatif) : si vous l'autorisez, l'application programme des **rappels locaux** (par exemple « votre coffre du jour vous attend ») sur votre appareil, générés par l'application elle-même, sans serveur. Vous pouvez les désactiver dans l'application (écran Coffre du jour) ou dans les réglages du système.
 - **Vibration** : pour le retour haptique pendant le jeu. Elle peut être désactivée dans le menu Pause.
 
