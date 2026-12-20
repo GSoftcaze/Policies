@@ -26,34 +26,3 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 Open an issue at https://github.com/GSoftcaze/Policies/issues
-
----
-
-# River Town Revival – Politique de confidentialité
-
-Dernière mise à jour : 13 décembre 2026
-
-**River Town Revival** ne demande aucun compte et nous ne collectons pas nous-mêmes de données personnelles. Le jeu propose des **vidéos publicitaires récompensées, facultatives**, diffusées par Google AdMob, qui traite certaines données comme décrit ci-dessous.
-
-## Ce que l'application enregistre
-- Votre progression (ville, bâtiments, pièces, missions, réglages) est enregistrée **uniquement sur votre appareil** (stockage local) et n'en sort jamais. Désinstaller l'application ou effacer ses données la supprime.
-- Le jeu garde quelques statistiques de jeu, comme le temps de jeu, uniquement sur votre appareil ; elles ne nous sont jamais envoyées.
-
-## Publicité (Google AdMob)
-- Le jeu propose des récompenses facultatives en échange d'une pub (par exemple doubler vos revenus pendant quelques minutes). Une pub n'est affichée que si vous choisissez de la regarder.
-- Pour diffuser ces pubs, **Google AdMob** peut collecter et utiliser l'identifiant publicitaire de votre appareil, votre adresse IP, des informations sur l'appareil et l'application, et vos interactions avec les pubs. Ces données sont traitées par Google selon sa propre politique : https://policies.google.com/privacy
-- Dans l'Espace économique européen, au Royaume-Uni et partout où la loi l'exige, l'application demande votre consentement (message de consentement de Google) avant de personnaliser les pubs. Vous pouvez réinitialiser votre identifiant publicitaire dans les réglages Android (Paramètres > Google > Annonces).
-- Sans connexion Internet, le jeu fonctionne normalement ; seules les pubs facultatives sont indisponibles.
-
-## Ce que l'application ne fait pas
-- Aucun service d'analyse, aucun compte, aucune vente de données de notre part.
-- L'application n'accède ni à votre position, ni à vos contacts, ni à l'appareil photo, ni au micro, ni à vos fichiers.
-
-## Enfants
-Le jeu ne s'adresse pas aux enfants de moins de 13 ans et nous ne collectons sciemment aucune information auprès d'eux. Les pubs ne sont pas destinées aux enfants de moins de 13 ans.
-
-## Modifications
-En cas de changement, la nouvelle version sera publiée à cette adresse avec une date mise à jour.
-
-## Contact
-Ouvrez un ticket sur https://github.com/GSoftcaze/Policies/issues
