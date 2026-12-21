@@ -9,3 +9,4 @@ Privacy policies of the apps.
 - [Merge Survivors](merge-survivors-privacy-policy.md)
 - [Domino Draw 3D](domino-draw-3d-privacy-policy.md)
 - [Stack & Draw](stack-and-draw-privacy-policy.md)
+- [Draw Maze](draw-maze-privacy-policy.md)
