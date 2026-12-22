@@ -4,7 +4,7 @@ Last updated: December 22, 2026
 
 *Version française plus bas / French version below.*
 
-**Messy Room** (package `com.skaaapi.chambreenbazar`) does not require an account and we do not ask you for any personal information such as your name or e-mail. We do not send any personal data to the developer.
+**Messy Room** (package `com.skaaapi.messyroom`) does not require an account and we do not ask you for any personal information such as your name or e-mail. We do not send any personal data to the developer.
 
 ## What the app stores on your device
 Your progress (rooms, stars, coins, upgrades, hats, outfits, daily gift, settings) is stored **only on your device**. Uninstalling the app or clearing its data deletes it.
@@ -36,7 +36,7 @@ If this policy changes, the new version will be published at this address with a
 
 Dernière mise à jour : 22 décembre 2026
 
-**Chambre en bazar** (package `com.skaaapi.chambreenbazar`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur.
+**Chambre en bazar** (package `com.skaaapi.messyroom`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur.
 
 ## Ce que l'application enregistre sur votre appareil
 Votre progression (chambres, étoiles, pièces, améliorations, bonnets, tenues, cadeau du jour, réglages) est enregistrée **uniquement sur votre appareil**. Désinstaller l'application ou effacer ses données la supprime.
