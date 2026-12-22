@@ -7,7 +7,7 @@ Last updated: December 22, 2026
 **Giant Ball** (package `com.skaaapi.boulettegeante`) does not require an account and we do not ask you for any personal information such as your name or e-mail. We do not send any personal data to the developer.
 
 ## What the app stores on your device
-Your progress (coins, trophies, upgrades, skins, trails, maps, best size, daily gift, settings) is stored **only on your device**. Uninstalling the app or clearing its data deletes it.
+Your progress (coins, trophies, upgrades, skins, trails, maps, best size, daily missions, reward calendar, collection, settings) is stored **only on your device**. Uninstalling the app or clearing its data deletes it.
 
 ## Advertising
 - The game offers **optional rewarded ads** (to triple your coins or to start bigger), only when you tap a button, and may show a short **ad between two rounds** (from the third round on, with limited frequency).
@@ -39,7 +39,7 @@ Dernière mise à jour : 22 décembre 2026
 **Boulette Géante** (package `com.skaaapi.boulettegeante`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur.
 
 ## Ce que l'application enregistre sur votre appareil
-Votre progression (pièces, trophées, améliorations, skins, traînées, cartes, record de taille, cadeau du jour, réglages) est enregistrée **uniquement sur votre appareil**. Désinstaller l'application ou effacer ses données la supprime.
+Votre progression (pièces, trophées, améliorations, skins, traînées, cartes, record de taille, missions du jour, calendrier de récompenses, collection, réglages) est enregistrée **uniquement sur votre appareil**. Désinstaller l'application ou effacer ses données la supprime.
 
 ## Publicité
 - Le jeu propose des **publicités récompensées facultatives** (tripler les pièces ou démarrer plus gros), uniquement lorsque vous appuyez sur un bouton, et peut afficher une courte **publicité entre deux parties** (à partir de la troisième, à fréquence limitée).
