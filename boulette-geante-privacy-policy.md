@@ -4,7 +4,7 @@ Last updated: December 22, 2026
 
 *Version française plus bas / French version below.*
 
-**Giant Ball** (package `com.skaaapi.boulettegeante`) does not require an account and we do not ask you for any personal information such as your name or e-mail. We do not send any personal data to the developer.
+**Giant Ball** (package `com.skaaapi.giantball`) does not require an account and we do not ask you for any personal information such as your name or e-mail. We do not send any personal data to the developer.
 
 ## What the app stores on your device
 Your progress (coins, trophies, upgrades, skins, trails, maps, best size, daily missions, reward calendar, collection, settings) is stored **only on your device**. Uninstalling the app or clearing its data deletes it.
@@ -36,7 +36,7 @@ If this policy changes, the new version will be published at this address with a
 
 Dernière mise à jour : 22 décembre 2026
 
-**Boulette Géante** (package `com.skaaapi.boulettegeante`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur.
+**Boulette Géante** (package `com.skaaapi.giantball`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur.
 
 ## Ce que l'application enregistre sur votre appareil
 Votre progression (pièces, trophées, améliorations, skins, traînées, cartes, record de taille, missions du jour, calendrier de récompenses, collection, réglages) est enregistrée **uniquement sur votre appareil**. Désinstaller l'application ou effacer ses données la supprime.
