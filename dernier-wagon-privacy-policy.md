@@ -1,16 +1,16 @@
-# Dernier Wagon – Privacy Policy
+# Last Wagon (Dernier Wagon) – Privacy Policy
 
 Last updated: December 22, 2026
 
 *Version française plus bas / French version below.*
 
-**Dernier Wagon** (package `com.skaaapi.dernierwagon`) does not require an account and we do not ask you for any personal information such as your name or e-mail. We do not send any personal data to the developer.
+**Last Wagon**, called *Dernier Wagon* in French (package `com.skaaapi.lastwagon`), does not require an account and we do not ask you for any personal information such as your name or e-mail. We do not send any personal data to the developer.
 
 ## What the app stores on your device
 Your progress (bolts, upgrades, unlocked wagons and regions, locomotive skins, best wave, settings) is stored **only on your device**. Uninstalling the app or clearing its data deletes it.
 
 ## Advertising
-- The game offers **optional rewarded ads** (new wagon choices, one revive, double bolts), only when you tap a button, and may show a short **ad between two runs**, at a limited frequency.
+- The game offers **optional rewarded ads** (new wagon choices, one revive, double bolts), only when you tap a button. There are no ads between runs.
 - In the current version these ads are **simulated inside the app**: no real ad is loaded, no ad network is contacted and no data is collected for advertising. The Google Mobile Ads (AdMob) component is included in the app but is not started. If real ads are enabled in a future version, this policy will be updated first. In that case Google may collect, under its own policy, your advertising ID, approximate location derived from your IP address, device and app information and ad interactions (https://policies.google.com/technologies/ads and https://policies.google.com/privacy).
 
 ## Analytics
@@ -36,13 +36,13 @@ If this policy changes, the new version will be published at this address with a
 
 Dernière mise à jour : 22 décembre 2026
 
-**Dernier Wagon** (package `com.skaaapi.dernierwagon`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur.
+**Dernier Wagon** (package `com.skaaapi.lastwagon`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur.
 
 ## Ce que l'application enregistre sur votre appareil
 Votre progression (boulons, améliorations, wagons et régions débloqués, skins de locomotive, meilleure vague, réglages) est enregistrée **uniquement sur votre appareil**. Désinstaller l'application ou effacer ses données la supprime.
 
 ## Publicité
-- Le jeu propose des **publicités récompensées facultatives** (nouveau choix de wagons, une résurrection, boulons doublés), uniquement lorsque vous appuyez sur un bouton, et peut afficher une courte **publicité entre deux parties**, à fréquence limitée.
+- Le jeu propose des **publicités récompensées facultatives** (nouveau choix de wagons, une résurrection, boulons doublés), uniquement lorsque vous appuyez sur un bouton. Aucune publicité n'est affichée entre les parties.
 - Dans la version actuelle, ces publicités sont **simulées dans l'application** : aucune vraie publicité n'est chargée, aucun réseau publicitaire n'est contacté et aucune donnée n'est collectée à des fins publicitaires. Le composant Google Mobile Ads (AdMob) est inclus dans l'application mais n'est pas démarré. Si de vraies publicités sont activées dans une version future, cette politique sera mise à jour au préalable. Dans ce cas, Google peut collecter, selon sa propre politique, votre identifiant publicitaire, votre localisation approximative déduite de l'adresse IP, des informations sur l'appareil et l'application et vos interactions avec les annonces (https://policies.google.com/technologies/ads et https://policies.google.com/privacy).
 
 ## Analyse d'usage
