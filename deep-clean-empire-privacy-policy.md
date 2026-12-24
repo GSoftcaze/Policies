@@ -1,8 +1,8 @@
 # Deep Clean Empire – Privacy Policy
 
-Last updated: December 19, 2026
+Last updated: December 24, 2026
 
-**Deep Clean Empire** does not require an account and we do not ask you for any personal information such as your name or e-mail. The app uses third-party services for analytics and attribution (Adjust, GameAnalytics, Facebook) and, when enabled, for advertising (Google AdMob), described below.
+**Deep Clean Empire** does not require an account and we do not ask you for any personal information such as your name or e-mail. The app uses third-party services for analytics and attribution (Adjust, GameAnalytics, Facebook, Voodoo Analytics) and, when enabled, for advertising (Google AdMob), described below.
 
 ## What the app stores on your device
 - Your progress (money, level, completed jobs, equipment, employees, daily reward streak, achievements, settings) is stored **only on your device** (local storage) and never sent to us. Uninstalling the app or clearing its data deletes it.
@@ -14,12 +14,14 @@ Last updated: December 19, 2026
 - You can reset or disable your advertising ID in your Android settings (Settings → Google → Ads).
 - More information: https://policies.google.com/technologies/ads and https://policies.google.com/privacy
 
-## Analytics and attribution (Adjust, GameAnalytics, Facebook)
+## Analytics and attribution (Adjust, GameAnalytics, Facebook, Voodoo Analytics)
 - To understand how the game is played and to measure which campaigns bring players, the app uses:
   - **Adjust** (attribution): install and session information, device and app information, IP address and the **advertising ID**.
   - **GameAnalytics** (gameplay analytics): anonymous gameplay events (jobs started, completed or abandoned, play time, upgrades, in-game currency earned and spent, ad events), a randomly generated user identifier, device model, operating system, app version and country.
   - **Facebook SDK** (campaign attribution): app install and activity information and the **advertising ID**.
-- This data does not identify you directly and we do not combine it with your name or contact details. Each provider processes it under its own privacy policy: https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy and https://www.facebook.com/privacy/policy/
+  - **Voodoo Analytics** (game publisher analytics, operated by Voodoo): app install and app open events, game start and finish events with their duration, in-game purchases of items, performance measurements (frame rate, memory, battery level), a randomly generated installation identifier, device model, Android version, app version and approximate location derived from the IP address.
+  - **Crash and error reports** (sent to GameAnalytics): technical error messages (for example a script error), without personal information.
+- This data does not identify you directly and we do not combine it with your name or contact details. Each provider processes it under its own privacy policy: https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy , https://www.facebook.com/privacy/policy/ and https://www.voodoo.io/privacy
 - You can reset or delete your advertising ID in your Android settings (Settings → Google → Ads).
 
 ## What the app does not do
