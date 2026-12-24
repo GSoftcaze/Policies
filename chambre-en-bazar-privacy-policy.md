@@ -1,6 +1,6 @@
 # Messy Room (Chambre en bazar) – Privacy Policy
 
-Last updated: December 22, 2026
+Last updated: December 24, 2026
 
 *Version française plus bas / French version below.*
 
@@ -10,12 +10,13 @@ Last updated: December 22, 2026
 Your progress (rooms, stars, coins, upgrades, hats, outfits, daily gift, settings) is stored **only on your device**. Uninstalling the app or clearing its data deletes it.
 
 ## Advertising
-- The game offers **optional rewarded ads** (to triple your coins or to get a magnet for 20 seconds), only when you tap a button, and may show a short **ad between two rooms**.
+- The game offers **optional rewarded ads** (to triple your coins or to get a magnet for 20 seconds), only when you tap a button. There are no ads between rooms.
 - In the current version these ads are **simulated inside the app**: no real ad is loaded, no ad network is contacted and no data is collected for advertising. The Google Mobile Ads (AdMob) component is included in the app but is not started. If real ads are enabled in a future version, this policy will be updated first. In that case Google may collect, under its own policy, your advertising ID, approximate location derived from your IP address, device and app information and ad interactions (https://policies.google.com/technologies/ads and https://policies.google.com/privacy).
 
 ## Analytics and attribution
-The Android app includes three services that start when the app opens:
+The Android app includes four services that start when the app opens:
 
+- **Voodoo Analytics**, Voodoo (game publisher statistics: a random installation identifier, how you use the game, performance such as frame rate, memory and battery level, Android version): https://www.voodoo.io/privacy
 - **Adjust** (install attribution): https://www.adjust.com/terms/privacy-policy/
 - **GameAnalytics** (gameplay statistics): https://gameanalytics.com/privacy/
 - **Facebook SDK, Meta** (advertising campaign measurement): https://www.facebook.com/privacy/policy/
@@ -42,7 +43,7 @@ If this policy changes, the new version will be published at this address with a
 
 # Chambre en bazar – Politique de confidentialité
 
-Dernière mise à jour : 22 décembre 2026
+Dernière mise à jour : 24 décembre 2026
 
 **Chambre en bazar** (package `com.skaaapi.messyroom`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Elle utilise en revanche des services d'analyse d'usage et d'attribution, décrits ci-dessous, qui collectent des données techniques et d'usage.
 
@@ -50,12 +51,13 @@ Dernière mise à jour : 22 décembre 2026
 Votre progression (chambres, étoiles, pièces, améliorations, bonnets, tenues, cadeau du jour, réglages) est enregistrée **uniquement sur votre appareil**. Désinstaller l'application ou effacer ses données la supprime.
 
 ## Publicité
-- Le jeu propose des **publicités récompensées facultatives** (tripler les pièces ou obtenir un aimant pendant 20 secondes), uniquement lorsque vous appuyez sur un bouton, et peut afficher une courte **publicité entre deux chambres**.
+- Le jeu propose des **publicités récompensées facultatives** (tripler les pièces ou obtenir un aimant pendant 20 secondes), uniquement lorsque vous appuyez sur un bouton. Il n'y a aucune publicité entre les chambres.
 - Dans la version actuelle, ces publicités sont **simulées dans l'application** : aucune vraie publicité n'est chargée, aucun réseau publicitaire n'est contacté et aucune donnée n'est collectée à des fins publicitaires. Le composant Google Mobile Ads (AdMob) est inclus dans l'application mais n'est pas démarré. Si de vraies publicités sont activées dans une version future, cette politique sera mise à jour au préalable. Dans ce cas, Google peut collecter, selon sa propre politique, votre identifiant publicitaire, votre localisation approximative déduite de l'adresse IP, des informations sur l'appareil et l'application et vos interactions avec les annonces (https://policies.google.com/technologies/ads et https://policies.google.com/privacy).
 
 ## Analyse d'usage et attribution
-L'application Android intègre trois services qui démarrent à l'ouverture de l'application :
+L'application Android intègre quatre services qui démarrent à l'ouverture de l'application :
 
+- **Voodoo Analytics**, Voodoo (statistiques pour l'éditeur : identifiant aléatoire d'installation, utilisation du jeu, performances comme la fluidité, la mémoire et le niveau de batterie, version d'Android) : https://www.voodoo.io/privacy
 - **Adjust** (attribution des installations) : https://www.adjust.com/terms/privacy-policy/
 - **GameAnalytics** (statistiques de jeu) : https://gameanalytics.com/privacy/
 - **Facebook SDK, Meta** (mesure des campagnes publicitaires) : https://www.facebook.com/privacy/policy/
