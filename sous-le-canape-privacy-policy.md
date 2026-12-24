@@ -1,6 +1,6 @@
 # Under the Couch (Sous le canapé) – Privacy Policy
 
-Last updated: December 21, 2026
+Last updated: December 24, 2026
 
 *Version française plus bas / French version below.*
 
@@ -13,12 +13,13 @@ Last updated: December 21, 2026
 - The game offers **optional rewarded ads** (for example to double the food you bring back, or to get a second chance), only when you tap a button, never during play.
 - In the current version these ads are **simulated inside the app**: no real ad is loaded, no ad network is contacted and no data is collected for advertising. If real ads (Google AdMob) are enabled in a future version, this policy will be updated first. In that case Google may collect, under its own policy, your advertising ID, approximate location derived from your IP address, device and app information and ad interactions (https://policies.google.com/technologies/ads and https://policies.google.com/privacy). You can reset or disable your advertising ID in your Android settings (Settings → Google → Ads).
 
-## Analytics and attribution (Adjust, GameAnalytics, Facebook)
+## Analytics and attribution (Voodoo, Adjust, GameAnalytics, Facebook)
 - To understand how the game is played and to measure which campaigns bring players, the app uses:
+  - **Voodoo Analytics** (our publishing partner Voodoo): first launch and app opens, sessions, games started and finished (zone, score, duration), in-game items obtained, performance data (frame rate, memory use, battery level), a randomly generated installation identifier, app version, Android version and IP address. The advertising ID is not sent to this service.
   - **Adjust** (attribution): install and session information, device and app information, IP address and the **advertising ID**.
-  - **GameAnalytics** (gameplay analytics): anonymous gameplay events (outings started, finished or abandoned, score, play time, levels reached, upgrades bought, in-game food earned and spent), a randomly generated user identifier, device model, operating system, app version and approximate location derived from the IP address.
+  - **GameAnalytics** (gameplay analytics): anonymous gameplay events (outings started, finished or abandoned, score, play time, levels reached, upgrades bought, in-game food earned and spent), performance and error reports, a randomly generated user identifier, device model, operating system, app version and approximate location derived from the IP address.
   - **Facebook SDK** (campaign attribution): app install and activity information and the **advertising ID**.
-- This data does not identify you directly and we do not combine it with your name or contact details. Each provider processes it under its own privacy policy: https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy and https://www.facebook.com/privacy/policy/
+- This data does not identify you directly and we do not combine it with your name or contact details. Each provider processes it under its own privacy policy: https://www.voodoo.io/privacy , https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy and https://www.facebook.com/privacy/policy/
 - You can reset or delete your advertising ID in your Android settings (Settings → Google → Ads).
 
 ## What the app does not do
@@ -45,7 +46,7 @@ Open an issue at https://github.com/GSoftcaze/Policies/issues
 
 # Sous le canapé – Politique de confidentialité
 
-Dernière mise à jour : 21 décembre 2026
+Dernière mise à jour : 24 décembre 2026
 
 **Sous le canapé** (package `com.skaaapi.souslecanape`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur.
 
@@ -56,12 +57,13 @@ Dernière mise à jour : 21 décembre 2026
 - Le jeu propose des **publicités récompensées facultatives** (par exemple pour doubler la nourriture rapportée ou obtenir une seconde chance), uniquement lorsque vous appuyez sur un bouton, jamais pendant la partie.
 - Dans la version actuelle, ces publicités sont **simulées dans l'application** : aucune vraie publicité n'est chargée, aucun réseau publicitaire n'est contacté et aucune donnée n'est collectée à des fins publicitaires. Si de vraies publicités (Google AdMob) sont activées dans une version future, cette politique sera mise à jour au préalable. Dans ce cas, Google peut collecter, selon sa propre politique, votre identifiant publicitaire, votre localisation approximative déduite de l'adresse IP, des informations sur l'appareil et l'application et vos interactions avec les annonces (https://policies.google.com/technologies/ads et https://policies.google.com/privacy). Vous pouvez réinitialiser ou désactiver votre identifiant publicitaire dans les réglages Android (Paramètres → Google → Annonces).
 
-## Analyse et attribution (Adjust, GameAnalytics, Facebook)
+## Analyse et attribution (Voodoo, Adjust, GameAnalytics, Facebook)
 - Pour comprendre comment le jeu est utilisé et mesurer quelles campagnes amènent des joueurs, l'application utilise :
+  - **Voodoo Analytics** (Voodoo, notre partenaire d'édition) : premier lancement et ouvertures de l'application, sessions, parties commencées et terminées (zone, score, durée), objets obtenus dans le jeu, données de performance (images par seconde, mémoire utilisée, niveau de batterie), un identifiant d'installation généré aléatoirement, la version de l'application, la version d'Android et l'adresse IP. L'identifiant publicitaire n'est pas envoyé à ce service.
   - **Adjust** (attribution) : informations d'installation et de session, informations sur l'appareil et l'application, adresse IP et **identifiant publicitaire**.
-  - **GameAnalytics** (analyse du jeu) : événements de jeu anonymes (sorties commencées, terminées ou abandonnées, score, temps de jeu, niveaux atteints, améliorations achetées, nourriture gagnée et dépensée dans le jeu), un identifiant utilisateur généré aléatoirement, le modèle d'appareil, le système d'exploitation, la version de l'application et une localisation approximative déduite de l'adresse IP.
+  - **GameAnalytics** (analyse du jeu) : événements de jeu anonymes (sorties commencées, terminées ou abandonnées, score, temps de jeu, niveaux atteints, améliorations achetées, nourriture gagnée et dépensée dans le jeu), des rapports de performance et d'erreurs, un identifiant utilisateur généré aléatoirement, le modèle d'appareil, le système d'exploitation, la version de l'application et une localisation approximative déduite de l'adresse IP.
   - **SDK Facebook** (attribution des campagnes) : informations d'installation et d'activité de l'application et **identifiant publicitaire**.
-- Ces données ne vous identifient pas directement et nous ne les croisons pas avec votre nom ni vos coordonnées. Chaque fournisseur les traite selon sa propre politique : https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy et https://www.facebook.com/privacy/policy/
+- Ces données ne vous identifient pas directement et nous ne les croisons pas avec votre nom ni vos coordonnées. Chaque fournisseur les traite selon sa propre politique : https://www.voodoo.io/privacy , https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy et https://www.facebook.com/privacy/policy/
 - Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android (Paramètres → Google → Annonces).
 
 ## Ce que l'application ne fait pas
