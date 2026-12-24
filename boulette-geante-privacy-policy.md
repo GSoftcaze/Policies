@@ -1,6 +1,6 @@
 # Giant Ball (Boulette Géante) – Privacy Policy
 
-Last updated: December 22, 2026
+Last updated: December 24, 2026
 
 *Version française plus bas / French version below.*
 
@@ -10,10 +10,12 @@ Last updated: December 22, 2026
 Your progress (coins, trophies, upgrades, skins, trails, maps, best size, daily missions, reward calendar, collection, settings) is stored **only on your device**. Uninstalling the app or clearing its data deletes it.
 
 ## Advertising
-- The game offers **optional rewarded ads** (to triple your coins or to start bigger), only when you tap a button, and may show a short **ad between two rounds** (from the third round on, with limited frequency).
+- The game offers **optional rewarded ads** (to triple your coins or to start bigger), only when you tap a button. There are no ads between screens.
 - In the current version these ads are **simulated inside the app**: no real ad is loaded, no ad network is contacted and no data is collected for advertising. The Google Mobile Ads (AdMob) component is included in the app but is not started. If real ads are enabled in a future version, this policy will be updated first. In that case Google may collect, under its own policy, your advertising ID, approximate location derived from your IP address, device and app information and ad interactions (https://policies.google.com/technologies/ads and https://policies.google.com/privacy).
 
 ## Analytics and attribution
+The app also uses **Voodoo Analytics** (statistics for the publisher Voodoo): it collects a random identifier created at installation, usage data (rounds, results, coins and items), performance measures (frame rate, memory, battery) and the Android version, and sends them to Voodoo (https://www.voodoo.io/privacy).
+
 The app uses **Adjust** (install attribution), **GameAnalytics** (game statistics) and the **Facebook SDK by Meta** (ad campaign attribution). From launch, they collect your advertising ID, device identifiers, device and app information, approximate location derived from your IP address and usage data (rounds played, results, items bought with in-game coins). This data is sent to these providers, which process it under their own policies: https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy , https://www.facebook.com/privacy/policy . You can reset or delete your advertising ID in your Android settings.
 
 ## What the app does not do
@@ -34,7 +36,7 @@ If this policy changes, the new version will be published at this address with a
 
 # Boulette Géante – Politique de confidentialité
 
-Dernière mise à jour : 22 décembre 2026
+Dernière mise à jour : 24 décembre 2026
 
 **Boulette Géante** (package `com.skaaapi.giantball`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Nous n'envoyons aucune donnée personnelle au développeur ; voir « Analyse d'usage » pour les données collectées par des services tiers.
 
@@ -42,10 +44,12 @@ Dernière mise à jour : 22 décembre 2026
 Votre progression (pièces, trophées, améliorations, skins, traînées, cartes, record de taille, missions du jour, calendrier de récompenses, collection, réglages) est enregistrée **uniquement sur votre appareil**. Désinstaller l'application ou effacer ses données la supprime.
 
 ## Publicité
-- Le jeu propose des **publicités récompensées facultatives** (tripler les pièces ou démarrer plus gros), uniquement lorsque vous appuyez sur un bouton, et peut afficher une courte **publicité entre deux parties** (à partir de la troisième, à fréquence limitée).
+- Le jeu propose des **publicités récompensées facultatives** (tripler les pièces ou démarrer plus gros), uniquement lorsque vous appuyez sur un bouton. Il n'y a pas de publicité entre les écrans.
 - Dans la version actuelle, ces publicités sont **simulées dans l'application** : aucune vraie publicité n'est chargée, aucun réseau publicitaire n'est contacté et aucune donnée n'est collectée à des fins publicitaires. Le composant Google Mobile Ads (AdMob) est inclus dans l'application mais n'est pas démarré. Si de vraies publicités sont activées dans une version future, cette politique sera mise à jour au préalable. Dans ce cas, Google peut collecter, selon sa propre politique, votre identifiant publicitaire, votre localisation approximative déduite de l'adresse IP, des informations sur l'appareil et l'application et vos interactions avec les annonces (https://policies.google.com/technologies/ads et https://policies.google.com/privacy).
 
 ## Analyse d'usage et attribution
+L'application utilise aussi **Voodoo Analytics** (statistiques pour l'éditeur Voodoo) : un identifiant aléatoire créé à l'installation, des données d'usage (parties, résultats, pièces et objets), des mesures de performance (images par seconde, mémoire, batterie) et la version d'Android sont collectés et envoyés à Voodoo (https://www.voodoo.io/privacy).
+
 L'application utilise **Adjust** (attribution des installations), **GameAnalytics** (statistiques de jeu) et le **SDK Facebook de Meta** (attribution des campagnes publicitaires). Dès le lancement, ils collectent votre identifiant publicitaire, des identifiants d'appareil, des informations sur l'appareil et l'application, votre localisation approximative déduite de l'adresse IP et des données d'usage (parties jouées, résultats, achats avec les pièces du jeu). Ces données sont transmises à ces prestataires, qui les traitent selon leurs propres règles : https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy , https://www.facebook.com/privacy/policy . Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android.
 
 ## Ce que l'application ne fait pas
