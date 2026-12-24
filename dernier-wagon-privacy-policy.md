@@ -1,6 +1,6 @@
 # Last Wagon (Dernier Wagon) – Privacy Policy
 
-Last updated: December 22, 2026
+Last updated: December 24, 2026
 
 *Version française plus bas / French version below.*
 
@@ -14,7 +14,7 @@ Your progress (bolts, upgrades, unlocked wagons and regions, locomotive skins, b
 - In the current version these ads are **simulated inside the app**: no real ad is loaded and no ad network is contacted to show ads. The Google Mobile Ads (AdMob) component is included in the app but is not started. If real ads are enabled in a future version, this policy will be updated first. In that case Google may collect, under its own policy, your advertising ID, approximate location derived from your IP address, device and app information and ad interactions (https://policies.google.com/technologies/ads and https://policies.google.com/privacy).
 
 ## Analytics and attribution
-From version 1.5.0, the app includes three services to measure how the game is played and which ads bring players: **Adjust** (https://www.adjust.com/terms/privacy-policy/), **GameAnalytics** (https://gameanalytics.com/privacy/) and the **Facebook SDK** by Meta (https://www.facebook.com/privacy/policy/). They may collect your advertising ID, other device identifiers, device and app information, IP address (and the approximate location derived from it) and gameplay events (waves reached, cards picked, power-ups used, playtime). This starts when the app opens. You can reset or delete your advertising ID in your Android settings.
+From version 1.5.0, the app includes three services to measure how the game is played and which ads bring players: **Adjust** (https://www.adjust.com/terms/privacy-policy/), **GameAnalytics** (https://gameanalytics.com/privacy/) and the **Facebook SDK** by Meta (https://www.facebook.com/privacy/policy/). From version 1.22.0, it also sends usage statistics to **Voodoo Analytics**, operated by Voodoo (https://www.voodoo.io/privacy): a random installation identifier, app version, Android version, total device memory, frame rate, battery level and gameplay events (games started and finished, items used, playtime). They may collect your advertising ID, other device identifiers, device and app information, IP address (and the approximate location derived from it) and gameplay events (waves reached, cards picked, power-ups used, playtime). This starts when the app opens. You can reset or delete your advertising ID in your Android settings.
 
 ## What the app does not do
 No account, no social sign-in, no in-app purchase, no access to your location, contacts, camera, microphone or files. The game is single-player.
@@ -34,7 +34,7 @@ If this policy changes, the new version will be published at this address with a
 
 # Dernier Wagon – Politique de confidentialité
 
-Dernière mise à jour : 22 décembre 2026
+Dernière mise à jour : 24 décembre 2026
 
 **Dernier Wagon** (package `com.skaaapi.lastwagon`) ne nécessite aucun compte et nous ne vous demandons aucune information personnelle (nom, e-mail…). Le développeur ne reçoit ni votre nom ni vos coordonnées ; voir « Analyse d'usage » ci-dessous pour les données techniques.
 
@@ -46,7 +46,7 @@ Votre progression (boulons, améliorations, wagons et régions débloqués, skin
 - Dans la version actuelle, ces publicités sont **simulées dans l'application** : aucune vraie publicité n'est chargée et aucun réseau publicitaire n'est contacté pour afficher des annonces. Le composant Google Mobile Ads (AdMob) est inclus dans l'application mais n'est pas démarré. Si de vraies publicités sont activées dans une version future, cette politique sera mise à jour au préalable. Dans ce cas, Google peut collecter, selon sa propre politique, votre identifiant publicitaire, votre localisation approximative déduite de l'adresse IP, des informations sur l'appareil et l'application et vos interactions avec les annonces (https://policies.google.com/technologies/ads et https://policies.google.com/privacy).
 
 ## Analyse d'usage et attribution
-À partir de la version 1.5.0, l'application intègre trois services qui mesurent la façon de jouer et les publicités qui amènent des joueurs : **Adjust** (https://www.adjust.com/terms/privacy-policy/), **GameAnalytics** (https://gameanalytics.com/privacy/) et le **SDK Facebook** de Meta (https://www.facebook.com/privacy/policy/). Ils peuvent collecter votre identifiant publicitaire, d'autres identifiants d'appareil, des informations sur l'appareil et l'application, votre adresse IP (et la localisation approximative qui en découle) et des événements de jeu (vagues atteintes, cartes choisies, pouvoirs utilisés, temps de jeu). La collecte commence à l'ouverture de l'application. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android.
+À partir de la version 1.5.0, l'application intègre trois services qui mesurent la façon de jouer et les publicités qui amènent des joueurs : **Adjust** (https://www.adjust.com/terms/privacy-policy/), **GameAnalytics** (https://gameanalytics.com/privacy/) et le **SDK Facebook** de Meta (https://www.facebook.com/privacy/policy/). À partir de la version 1.22.0, elle envoie aussi des statistiques d'usage à **Voodoo Analytics**, service de Voodoo (https://www.voodoo.io/privacy) : un identifiant d'installation aléatoire, la version de l'application et d'Android, la mémoire totale de l'appareil, la fluidité (images par seconde), le niveau de batterie et des événements de jeu (parties commencées et terminées, objets utilisés, temps de jeu). Ils peuvent collecter votre identifiant publicitaire, d'autres identifiants d'appareil, des informations sur l'appareil et l'application, votre adresse IP (et la localisation approximative qui en découle) et des événements de jeu (vagues atteintes, cartes choisies, pouvoirs utilisés, temps de jeu). La collecte commence à l'ouverture de l'application. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les réglages Android.
 
 ## Ce que l'application ne fait pas
 Aucun compte, aucune connexion via un réseau social, aucun achat intégré, aucun accès à votre position, à vos contacts, à l'appareil photo, au micro ou à vos fichiers. Le jeu est solo.
