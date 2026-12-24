@@ -1,8 +1,8 @@
 # Fish Evolution – Privacy Policy
 
-Last updated: December 19, 2026
+Last updated: December 24, 2026
 
-**Fish Evolution** (package `com.skaaapi.fishevolution`) does not require an account and we do not ask you for any personal information such as your name or e-mail. The app uses third-party services for analytics and attribution (Adjust, GameAnalytics, Facebook) and, when enabled, for advertising (Google AdMob), described below.
+**Fish Evolution** (package `com.skaaapi.fishevolution`) does not require an account and we do not ask you for any personal information such as your name or e-mail. The app uses third-party services for analytics and attribution (Voodoo, Adjust, GameAnalytics, Facebook) and, when enabled, for advertising (Google AdMob), described below.
 
 ## What the app stores on your device
 - Your progress (best size, coins, skins, upgrades, achievements, missions, daily-chest streak, settings) is stored **only on your device** and never sent to us. Uninstalling the app or clearing its data deletes it.
@@ -14,12 +14,13 @@ Last updated: December 19, 2026
 - You can reset or disable your advertising ID in your Android settings (Settings → Google → Ads).
 - More information: https://policies.google.com/technologies/ads and https://policies.google.com/privacy
 
-## Analytics and attribution (Adjust, GameAnalytics, Facebook)
+## Analytics and attribution (Voodoo, Adjust, GameAnalytics, Facebook)
 - To understand how the game is played and to measure which campaigns bring players, the app uses:
+  - **Voodoo Analytics** (gameplay and performance analytics, for the game's publishing tests with Voodoo): a randomly generated installation identifier, app launches, gameplay events (games started and finished, play time, best score, in-game item transactions, ad views when real ads are enabled), performance data (frame rate, memory, battery level), app version and Android version.
   - **Adjust** (attribution): install and session information, device and app information, IP address and the **advertising ID**.
   - **GameAnalytics** (gameplay analytics): anonymous gameplay events (games started, finished or abandoned, final size, play time, evolutions, bonuses used, upgrades, in-game coins earned and spent, ad events), a randomly generated user identifier, device model, operating system, app version and country.
   - **Facebook SDK** (campaign attribution): app install and activity information and the **advertising ID**.
-- This data does not identify you directly and we do not combine it with your name or contact details. Each provider processes it under its own privacy policy: https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy and https://www.facebook.com/privacy/policy/
+- This data does not identify you directly and we do not combine it with your name or contact details. Each provider processes it under its own privacy policy. For Adjust, GameAnalytics and Facebook: https://www.adjust.com/terms/privacy-policy/ , https://gameanalytics.com/privacy and https://www.facebook.com/privacy/policy/
 - You can reset or delete your advertising ID in your Android settings (Settings → Google → Ads).
 
 ## What the app does not do
