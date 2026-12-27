@@ -11,3 +11,4 @@ Privacy policies of the apps.
 - [Stack & Draw](stack-and-draw-privacy-policy.md)
 - [Draw Maze](draw-maze-privacy-policy.md)
 - [Under the Couch / Sous le canapé](sous-le-canape-privacy-policy.md)
+- [Snow Fort](snow-fort-privacy-policy.md)
