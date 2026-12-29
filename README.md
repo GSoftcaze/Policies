@@ -12,3 +12,4 @@ Privacy policies of the apps.
 - [Draw Maze](draw-maze-privacy-policy.md)
 - [Under the Couch / Sous le canapé](sous-le-canape-privacy-policy.md)
 - [Snow Fort](snow-fort-privacy-policy.md)
+- [Chairlift Jam / Télésiège Complet](telesiege-privacy-policy.md)
